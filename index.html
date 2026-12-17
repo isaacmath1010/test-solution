@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념 TEST 정답</title>
+<meta name="claude:search" content="삼각함수 단원 일반각과 호도법 개념 TEST의 정답과 해설을 보여 주는 답안 페이지입니다. 개념 빈칸 32칸의 정답과 O/X 23문항의 정답·해설을 수식과 함께 확인할 수 있고, 정답을 가려 두었다가 하나씩 눌러 확인하는 채점 모드가 있습니다. 청록색 머리 띠 아래 번호별 정답 목록이 이어지는 시험지 답지 형태입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1718);--ink:light-dark(#152224,#e6efef);--soft:light-dark(#5b6b6d,#9fb2b4);--line:light-dark(#dbe6e6,#22383a);--teal:#1b8a8c;--band:light-dark(#1b8a8c,#0f5557);--mist:light-dark(#e8f4f4,#132628);--red:light-dark(#d6364a,#ff6b7c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding-inline:max(5vw,16px)}
+h2{font-size:24px;line-height:1.2;margin:0 0 6px;font-weight:900}
+.katex{font-size:1.06em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--band);color:#fff;padding-block:clamp(32px,6vw,64px) clamp(24px,4vw,40px)}
+header h1{font-size:clamp(34px,6vw,50px);line-height:1.05;margin:0 0 14px;font-weight:900}
+header p{margin:0;font-size:17px;opacity:.92}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding-block:8px}
+nav a{color:var(--ink);text-decoration:none;font-weight:700;padding:10px 0}
+nav a:hover{color:var(--teal)}
+#toggle{margin-left:auto;font:inherit;font-weight:700;min-height:44px;padding:0 18px;border-radius:22px;border:2px solid var(--teal);background:transparent;color:var(--teal);cursor:pointer}
+#toggle[aria-pressed=true]{background:var(--teal);color:#fff}
+#toggle:focus-visible,.hid:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+</style>
+<header>
+  <div class="wrap">
+    <h1>개념 TEST 정답 및 해설</h1>
+    <p>1. 삼각함수 · 일반각과 호도법 — 개념 빈칸 32칸, O/X 23문항</p>
+  </div>
+</header>
+<nav>
+  <div class="wrap">
+    <a href="#blanks">Ⅰ. 개념 빈칸</a>
+    <a href="#ox">Ⅱ. O/X 판단</a>
+    <button id="toggle" type="button" aria-pressed="false">정답 가리기</button>
+  </div>
+</nav>
+
+<style>
+section{padding-block:36px 8px}
+.lead{color:var(--soft);margin:0 0 20px}
+#b-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+#b-list li{display:flex;gap:14px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line)}
+.no{flex:none;width:30px;font-weight:900;color:var(--teal);font-size:19px}
+.ans{font-weight:500;display:inline-block;min-width:120px}
+.notes{background:var(--mist);margin-top:24px;padding:18px 20px;border-radius:6px}
+.notes p{margin:0}.notes p+p{margin-top:10px}
+.notes b{color:var(--teal)}
+@media(max-width:640px){#b-list{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="blanks">
+  <div class="wrap">
+    <h2>Ⅰ. 개념 빈칸 채우기</h2>
+    <p class="lead">빈칸 번호 순서대로 정답을 정리했습니다.</p>
+    <ol id="b-list"></ol>
+    <div class="notes" id="b-notes"></div>
+  </div>
+</section>
+
+<style>
+#o-list{list-style:none;margin:0;padding:0}
+#o-list li{display:grid;grid-template-columns:40px 52px minmax(0,1fr);gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.mk{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:20px;border:3px solid var(--teal);color:var(--teal)}
+.mk.x{border-color:var(--red);color:var(--red)}
+.ex{line-height:1.9}
+.hid{position:relative;cursor:pointer;border-radius:6px}
+.hid>*{visibility:hidden}
+.hid::after{content:"눌러서 확인";position:absolute;inset:0;display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--soft);background:var(--mist);border-radius:6px}
+.mk.hid{border-color:var(--line)}
+.mk.hid::after{content:"?";font-size:18px;border-radius:50%}
+footer{padding-block:32px 48px;color:var(--soft);font-size:14px}
+</style>
+<section id="ox">
+  <div class="wrap">
+    <h2>Ⅱ. O/X 판단</h2>
+    <p class="lead">X인 문항은 해설에 바르게 고친 값이 들어 있습니다.</p>
+    <ol id="o-list"></ol>
+  </div>
+</section>
+<footer><div class="wrap">정답 가리기를 켜면 각 정답을 눌러 하나씩 확인할 수 있습니다.</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script>
+{
+const B = [
+  ["①","시초선"],["②","동경"],["③","양"],["④","음"],
+  ["⑤","$360^\\circ\\times n+\\alpha^\\circ$"],["⑥","$x$축의 양의 방향"],
+  ["⑦","$360^\\circ\\times n$"],["⑧","$360^\\circ\\times n+180^\\circ$"],
+  ["⑨","$360^\\circ\\times n$"],["⑩","$360^\\circ\\times n+180^\\circ$"],
+  ["⑪","$360^\\circ\\times n+90^\\circ$"],["⑫","$360^\\circ\\times n+270^\\circ$"],
+  ["⑬","$360^\\circ\\times n+120^\\circ$"],["⑭","$1$라디안"],["⑮","호도법"],
+  ["⑯","$\\dfrac{180^\\circ}{\\pi}$"],["⑰","$\\dfrac{\\pi}{180}$"],
+  ["⑱","$\\dfrac{\\pi}{6}$"],["⑲","$\\dfrac{\\pi}{4}$"],["⑳","$\\dfrac{\\pi}{3}$"],["㉑","$\\dfrac{\\pi}{2}$"],
+  ["㉒","$\\dfrac{2}{3}\\pi$"],["㉓","$\\dfrac{3}{4}\\pi$"],["㉔","$\\dfrac{5}{6}\\pi$"],["㉕","$2\\pi$"],
+  ["㉖","$2n\\pi+\\theta$"],["㉗","$r\\theta$"],["㉘","$\\dfrac{1}{2}r^2\\theta$"],["㉙","$\\dfrac{1}{2}rl$"],
+  ["㉚","$2r$"],["㉛","$2$"],["㉜","육십분법"]
+];
+const N = [
+  "<b>⑫·⑬</b> 원점을 지나는 직선이 $x$축의 양의 방향과 이루는 각의 크기를 $\\varphi$라 하면, 그 직선에 대하여 대칭인 두 동경은 $\\alpha+\\beta=360^\\circ\\times n+2\\varphi$를 만족한다. 직선 $y=-x$는 $\\varphi=135^\\circ$, 직선 $y=\\sqrt{3}x$는 $\\varphi=60^\\circ$이다. ⑫는 $360^\\circ\\times n-90^\\circ$도 정답이다.",
+  "<b>㉚·㉛</b> $2r+l\\ge 2\\sqrt{2rl}=4\\sqrt{S}$에서 등호는 $2r=l$일 때 성립하고, 이때 $\\theta=\\dfrac{l}{r}=2$이다."
+];
+const O = [
+  ["X","생략하는 것은 양의 부호 $+$이다."],
+  ["O","$750^\\circ=360^\\circ\\times 2+30^\\circ$"],
+  ["X","$-460^\\circ=360^\\circ\\times(-2)+260^\\circ$이므로 $360^\\circ\\times n+260^\\circ$"],
+  ["O","$390^\\circ-(-330^\\circ)=720^\\circ=360^\\circ\\times 2$"],
+  ["X","$90^\\circ$의 동경은 $y$축 위에 있으므로 어느 사분면에도 속하지 않는다."],
+  ["O","$-780^\\circ=360^\\circ\\times(-3)+300^\\circ$"],
+  ["X","$1000^\\circ=360^\\circ\\times 2+280^\\circ$이므로 제$4$사분면의 각"],
+  ["O","$-600^\\circ=360^\\circ\\times(-2)+120^\\circ$"],
+  ["X","$x$축에 대하여 대칭이면 $\\alpha+\\beta=360^\\circ\\times n$"],
+  ["O","$4\\theta-\\theta=360^\\circ\\times n$에서 $\\theta=120^\\circ\\times n$이고, $0^\\circ<\\theta<180^\\circ$이므로 $\\theta=120^\\circ$"],
+  ["O","$5\\theta-\\theta=360^\\circ\\times n+180^\\circ$에서 $\\theta=90^\\circ\\times n+45^\\circ$이고, $0^\\circ<\\theta<90^\\circ$이므로 $\\theta=45^\\circ$"],
+  ["X","$7\\theta+\\theta=360^\\circ\\times n$에서 $\\theta=45^\\circ\\times n$이고, $0^\\circ<\\theta<90^\\circ$이므로 $\\theta=45^\\circ$"],
+  ["O","$2\\theta+\\theta=360^\\circ\\times n+180^\\circ$에서 $\\theta=120^\\circ\\times n+60^\\circ$이고, $0^\\circ<\\theta<180^\\circ$이므로 $\\theta=60^\\circ$"],
+  ["X","$5\\theta+\\theta=2n\\pi+\\dfrac{\\pi}{2}$에서 $\\theta=\\dfrac{n\\pi}{3}+\\dfrac{\\pi}{12}$이고, $0<\\theta<\\dfrac{\\pi}{2}$이므로 $\\theta=\\dfrac{\\pi}{12}$ 또는 $\\theta=\\dfrac{5}{12}\\pi$"],
+  ["O","$1$라디안 $=\\dfrac{180^\\circ}{\\pi}$이므로 약 $57^\\circ$"],
+  ["O","$135\\times\\dfrac{\\pi}{180}=\\dfrac{3}{4}\\pi$"],
+  ["X","$-210\\times\\dfrac{\\pi}{180}=-\\dfrac{7}{6}\\pi$"],
+  ["X","$\\dfrac{5}{3}\\pi\\times\\dfrac{180^\\circ}{\\pi}=300^\\circ$"],
+  ["O","$\\dfrac{23}{6}\\pi=2\\pi\\times 1+\\dfrac{11}{6}\\pi$"],
+  ["X","$\\theta$는 반드시 호도법으로 나타낸 각이어야 한다."],
+  ["O","$l=6\\times\\dfrac{2}{3}\\pi=4\\pi$, $S=\\dfrac{1}{2}\\times 6^2\\times\\dfrac{2}{3}\\pi=12\\pi$"],
+  ["X","$S=\\dfrac{1}{2}\\times 4\\times 6=12$"],
+  ["O","$2r+l=20\\ge 2\\sqrt{2rl}=4\\sqrt{S}$에서 $S\\le 25$이고, 등호는 $r=5,\\ l=10$일 때 성립"]
+];
+
+const tex = s => s.split("$").map((p, i) => {
+  if (i % 2 === 0) return p;
+  try { return katex.renderToString(p, { throwOnError: false }); } catch (e) { return p; }
+}).join("");
+
+document.getElementById("b-list").innerHTML =
+  B.map(([n, a]) => `<li><span class="no">${n}</span><span class="ans" data-a><span>${tex(a)}</span></span></li>`).join("");
+document.getElementById("b-notes").innerHTML = N.map(s => `<p>${tex(s)}</p>`).join("");
+document.getElementById("o-list").innerHTML =
+  O.map(([m, e], i) => `<li><span class="no">${i + 1}</span><span class="mk${m === "X" ? " x" : ""}" data-a><span>${m}</span></span><span class="ex" data-a><span>${tex(e)}</span></span></li>`).join("");
+
+const btn = document.getElementById("toggle");
+const cells = [...document.querySelectorAll("[data-a]")];
+const hide = on => {
+  btn.setAttribute("aria-pressed", on);
+  btn.textContent = on ? "정답 모두 보기" : "정답 가리기";
+  cells.forEach(c => {
+    c.classList.toggle("hid", on);
+    if (on) { c.tabIndex = 0; c.setAttribute("role", "button"); }
+    else { c.removeAttribute("tabindex"); c.removeAttribute("role"); }
+  });
+};
+btn.addEventListener("click", () => hide(btn.getAttribute("aria-pressed") !== "true"));
+const reveal = c => { c.classList.remove("hid"); c.removeAttribute("tabindex"); c.removeAttribute("role"); };
+cells.forEach(c => {
+  c.addEventListener("click", () => c.classList.contains("hid") && reveal(c));
+  c.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && c.classList.contains("hid")) { e.preventDefault(); reveal(c); } });
+});
+}
+</script>
+</body>
+</html>
