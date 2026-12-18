@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>삼각함수의 그래프 그리기 정답</title>
+<meta name="claude:search" content="삼각함수의 그래프 그리기 연습 12문항의 정답과 해설 페이지입니다. 사인·코사인·탄젠트 함수의 정답 그래프와 주기, 최댓값·최솟값, 점근선의 방정식, 평행이동 해설을 유형별로 보여 주고, 정답을 가려 두었다가 하나씩 눌러 확인하는 채점 모드가 있습니다. 청록색 머리 띠 아래 그래프 카드가 이어지는 답지 형태입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1718);--ink:light-dark(#152224,#e6efef);--soft:light-dark(#5b6b6d,#9fb2b4);--line:light-dark(#dbe6e6,#22383a);--teal:#1b8a8c;--band:light-dark(#1b8a8c,#0f5557);--mist:light-dark(#e8f4f4,#132628)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:max(5vw,16px)}
+h2{font-size:24px;line-height:1.3;margin:0 0 6px;font-weight:900}
+.katex{font-size:1.06em}
+header{background:var(--band);color:#fff;padding-block:clamp(32px,6vw,64px) clamp(24px,4vw,40px)}
+header h1{font-size:clamp(34px,6vw,50px);line-height:1.05;margin:0 0 14px;font-weight:900}
+header p{margin:0;font-size:17px;opacity:.92}
+header a{color:#fff}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding-block:8px}
+nav a{color:var(--ink);text-decoration:none;font-weight:700;padding:10px 0}
+nav a:hover{color:var(--teal)}
+#toggle{margin-left:auto;font:inherit;font-weight:700;min-height:44px;padding:0 18px;border-radius:22px;border:2px solid var(--teal);background:transparent;color:var(--teal);cursor:pointer}
+#toggle[aria-pressed=true]{background:var(--teal);color:#fff}
+#toggle:focus-visible,.hid:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+section{padding-block:36px 8px;scroll-margin-top:60px}
+.lead{color:var(--soft);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{border:1px solid var(--line);border-radius:8px;padding:14px 14px 10px}
+.card h3{margin:0 0 10px;font-size:18px;font-weight:700;display:flex;gap:10px;align-items:baseline}
+.no{flex:none;font-weight:900;color:var(--teal);font-size:19px}
+.fig{background:#fff;border-radius:6px;overflow:hidden}
+.fig img{display:block;width:100%;height:auto}
+.info{margin:12px 0 0;padding:0;list-style:none}
+.info li{padding:4px 0;line-height:1.9}
+.info b{color:var(--teal);font-weight:700;margin-right:6px}
+.hid{position:relative;cursor:pointer;border-radius:6px}
+.hid>*{visibility:hidden}
+.hid::after{content:"눌러서 확인";position:absolute;inset:0;display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--soft);background:var(--mist);border-radius:6px}
+.sum{width:100%;border-collapse:collapse;margin-top:8px}
+.sum th,.sum td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:center}
+.sum th{color:var(--teal)}
+footer{padding-block:32px 48px;color:var(--soft);font-size:14px}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>삼각함수의 그래프 그리기 정답 및 해설</h1>
+    <p>(261218) 1. 삼각함수 · 그래프 그리기 12문항 · <a href="./trig-graph-practice.hwpx">문제지 받기(한글)</a></p>
+  </div>
+</header>
+<nav>
+  <div class="wrap">
+    <a href="#t1">유형 1</a>
+    <a href="#t2">유형 2</a>
+    <a href="#t3">유형 3</a>
+    <a href="#t4">유형 4</a>
+    <a href="#sum">정리</a>
+    <button id="toggle" type="button" aria-pressed="false">정답 가리기</button>
+  </div>
+</nav>
+<main id="main"></main>
+<section id="sum">
+  <div class="wrap">
+    <h2>정리: 주기와 최댓값·최솟값</h2>
+    <p class="lead">$a,\ b,\ c,\ d$는 상수이고 $a\ne 0,\ b\ne 0$이다.</p>
+    <table class="sum">
+      <thead><tr><th>함수</th><th>주기</th><th>최댓값</th><th>최솟값</th></tr></thead>
+      <tbody>
+        <tr><td>$y=a\sin(bx+c)+d$</td><td>$\dfrac{2\pi}{|b|}$</td><td>$|a|+d$</td><td>$-|a|+d$</td></tr>
+        <tr><td>$y=a\cos(bx+c)+d$</td><td>$\dfrac{2\pi}{|b|}$</td><td>$|a|+d$</td><td>$-|a|+d$</td></tr>
+        <tr><td>$y=a\tan(bx+c)+d$</td><td>$\dfrac{\pi}{|b|}$</td><td>없음</td><td>없음</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<footer><div class="wrap">정답 가리기를 켜면 그래프와 정답을 하나씩 눌러 확인할 수 있습니다. 점근선의 방정식에서 $n$은 정수입니다.</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script>
+{
+const T = [
+  ["유형 1", "$y=a\\sin x,\\ y=a\\cos x,\\ y=a\\tan x$"],
+  ["유형 2", "$y=\\sin bx,\\ y=\\cos bx,\\ y=\\tan bx$"],
+  ["유형 3", "$y=a\\sin bx,\\ y=a\\cos bx,\\ y=a\\tan bx$"],
+  ["유형 4", "$y=a\\sin(bx+c)+d,\\ y=a\\cos(bx+c)+d,\\ y=a\\tan(bx+c)+d$"]
+];
+const P = [
+  ["$y=3\\sin x$", [["주기", "$2\\pi$"], ["최댓값·최솟값", "$3,\\ -3$"], ["해설", "$y=\\sin x$의 그래프를 $y$축의 방향으로 $3$배 한 것이다."]]],
+  ["$y=-2\\cos x$", [["주기", "$2\\pi$"], ["최댓값·최솟값", "$2,\\ -2$"], ["해설", "$y=2\\cos x$의 그래프를 $x$축에 대하여 대칭이동한 것이다."]]],
+  ["$y=2\\tan x$", [["주기", "$\\pi$"], ["점근선", "$x=n\\pi+\\dfrac{\\pi}{2}$"], ["해설", "최댓값과 최솟값은 없다."]]],
+  ["$y=\\sin 2x$", [["주기", "$\\dfrac{2\\pi}{2}=\\pi$"], ["최댓값·최솟값", "$1,\\ -1$"]]],
+  ["$y=\\cos\\dfrac{x}{2}$", [["주기", "$\\dfrac{2\\pi}{\\frac{1}{2}}=4\\pi$"], ["최댓값·최솟값", "$1,\\ -1$"]]],
+  ["$y=\\tan 2x$", [["주기", "$\\dfrac{\\pi}{2}$"], ["점근선", "$2x=n\\pi+\\dfrac{\\pi}{2}$에서 $x=\\dfrac{n\\pi}{2}+\\dfrac{\\pi}{4}$"]]],
+  ["$y=2\\sin 3x$", [["주기", "$\\dfrac{2\\pi}{3}$"], ["최댓값·최솟값", "$2,\\ -2$"]]],
+  ["$y=3\\cos \\pi x$", [["주기", "$\\dfrac{2\\pi}{\\pi}=2$"], ["최댓값·최솟값", "$3,\\ -3$"]]],
+  ["$y=3\\tan\\dfrac{x}{2}$", [["주기", "$\\dfrac{\\pi}{\\frac{1}{2}}=2\\pi$"], ["점근선", "$\\dfrac{x}{2}=n\\pi+\\dfrac{\\pi}{2}$에서 $x=2n\\pi+\\pi$"]]],
+  ["$y=2\\sin\\left(2x-\\dfrac{\\pi}{3}\\right)+1$", [["주기", "$\\pi$"], ["최댓값·최솟값", "$3,\\ -1$"],
+    ["해설", "$y=2\\sin 2\\left(x-\\dfrac{\\pi}{6}\\right)+1$이므로 $y=2\\sin 2x$의 그래프를 $x$축의 방향으로 $\\dfrac{\\pi}{6}$만큼, $y$축의 방향으로 $1$만큼 평행이동한 것이다."]]],
+  ["$y=2\\cos\\left(\\dfrac{x}{2}+\\dfrac{\\pi}{4}\\right)-1$", [["주기", "$4\\pi$"], ["최댓값·최솟값", "$1,\\ -3$"],
+    ["해설", "$y=2\\cos\\dfrac{1}{2}\\left(x+\\dfrac{\\pi}{2}\\right)-1$이므로 $y=2\\cos\\dfrac{x}{2}$의 그래프를 $x$축의 방향으로 $-\\dfrac{\\pi}{2}$만큼, $y$축의 방향으로 $-1$만큼 평행이동한 것이다."]]],
+  ["$y=2\\tan\\left(2x-\\dfrac{\\pi}{2}\\right)+1$", [["주기", "$\\dfrac{\\pi}{2}$"], ["점근선", "$2x-\\dfrac{\\pi}{2}=n\\pi+\\dfrac{\\pi}{2}$에서 $x=\\dfrac{n\\pi}{2}$"],
+    ["해설", "$y=2\\tan 2\\left(x-\\dfrac{\\pi}{4}\\right)+1$이므로 $y=2\\tan 2x$의 그래프를 $x$축의 방향으로 $\\dfrac{\\pi}{4}$만큼, $y$축의 방향으로 $1$만큼 평행이동한 것이다. 이때 $y$축(직선 $x=0$)도 점근선이다."]]]
+];
+
+const tex = s => s.split("$").map((p, i) => {
+  if (i % 2 === 0) return p;
+  try { return katex.renderToString(p, { throwOnError: false }); } catch (e) { return p; }
+}).join("");
+
+document.getElementById("main").innerHTML = T.map(([name, f], t) => `
+<section id="t${t + 1}"><div class="wrap">
+  <h2>${name}. ${tex(f)}</h2>
+  <div class="grid">${P.slice(3 * t, 3 * t + 3).map(([fn, info], j) => {
+    const k = 3 * t + j + 1, id = String(k).padStart(2, "0");
+    return `<article class="card">
+      <h3><span class="no">${k}</span><span>${tex(fn)}</span></h3>
+      <div class="fig" data-a><img src="./images/g${id}.png" alt="${k}번 정답 그래프" loading="lazy" width="900" height="625"></div>
+      <ul class="info">${info.map(([h, v]) => `<li data-a><span><b>${h}</b>${tex(v)}</span></li>`).join("")}</ul>
+    </article>`;
+  }).join("")}</div>
+</div></section>`).join("");
+
+document.querySelectorAll("#sum td, #sum .lead, footer .wrap").forEach(el => { el.innerHTML = tex(el.innerHTML); });
+
+const btn = document.getElementById("toggle");
+const cells = [...document.querySelectorAll("[data-a]")];
+const hide = on => {
+  btn.setAttribute("aria-pressed", on);
+  btn.textContent = on ? "정답 모두 보기" : "정답 가리기";
+  cells.forEach(c => {
+    c.classList.toggle("hid", on);
+    if (on) { c.tabIndex = 0; c.setAttribute("role", "button"); }
+    else { c.removeAttribute("tabindex"); c.removeAttribute("role"); }
+  });
+};
+btn.addEventListener("click", () => hide(btn.getAttribute("aria-pressed") !== "true"));
+const reveal = c => { c.classList.remove("hid"); c.removeAttribute("tabindex"); c.removeAttribute("role"); };
+cells.forEach(c => {
+  c.addEventListener("click", () => c.classList.contains("hid") && reveal(c));
+  c.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && c.classList.contains("hid")) { e.preventDefault(); reveal(c); } });
+});
+}
+</script>
+</body>
+</html>
